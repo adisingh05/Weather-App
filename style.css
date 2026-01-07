@@ -1,74 +1,74 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-body{
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #121212;
-    color: #FFFFFF;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
+body {
+  background: url("asset/bg1.jpg");
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
 }
 
-.container{
-    background-color: #1e1e1e;
+/* .container{
+    background-color: #0c7ce4;
     padding: 20px;
     border-radius: 10px;
     width: 400px;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 5px 15px rgba(5, 128, 165, 0.2);
     text-align: center;
+} */
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 24px;
 }
 
-h1{
-    margin-bottom: 20px;
-    font-size: 24px;
+.input-container {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
 }
 
-
-.input-container{
-    display: flex;
-    justify-content: space-between;
-    margin-bottom: 20px;
+input[type="text"] {
+  width: 70%;
+  padding: 10px;
+  background-color: #083ed3;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  outline: none;
 }
 
-input[type="text"]{
-    width: 70%;
-    padding: 10px;
-    background-color: #333333;
-    border: none;
-    border-radius: 5px;
-    color: #FFF;
-    outline: none;
+button {
+  width: 25%;
+  padding: 10px;
+  background-color: #6300ea;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s;
 }
 
-button{
-    width: 25%;
-    padding: 10px;
-    background-color: #6300EA;
-    border: none;
-    border-radius: 5px;
-    color: #FFF;
-    cursor: pointer;
-    transition: background-color 0.3s;
+button:hover {
+  background-color: rgb(21, 38, 197);
 }
 
-button:hover{
-    background-color: rgb(21, 38, 197);
+#weather-info {
+  margin-top: 20px;
 }
 
-#weather-info{
-    margin-top: 20px;
+.hidden {
+  display: none;
 }
 
-.hidden{
-    display: none;
-}
-
-#error-message{
-    color: rgb(180, 11, 19);
-    margin-top: 20px;
+#error-message {
+  color: rgb(180, 11, 19);
+  margin-top: 20px;
 }
